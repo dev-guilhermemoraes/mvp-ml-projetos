@@ -1,6 +1,7 @@
 # Preditor de Resultado de Projetos de Infraestrutura
 
 **🎥 Vídeo de apresentação:** https://www.youtube.com/watch?v=H3TuQsWvLFY
+
 **📓 Notebook no Colab:** https://colab.research.google.com/github/dev-guilhermemoraes/mvp-ml-projetos/blob/main/notebook/MVP_Preditor_Projetos_Banco_Mundial.ipynb
 
 MVP da pós-graduação em Engenharia de Software (Sprint: Qualidade de Software, Segurança e Sistemas Inteligentes).
