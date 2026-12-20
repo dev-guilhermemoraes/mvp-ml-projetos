@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preditor de Resultado de Projetos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <p class="sobretitulo">MVP · Engenharia de Software · Sistemas Inteligentes</p>
+    <h1>Preditor de Resultado de Projetos de Infraestrutura</h1>
+    <p class="subtitulo">
+      Informe as características de um projeto de investimento e veja se ele tende a ter resultado
+      <strong>satisfatório</strong> ou <strong>insatisfatório</strong>, segundo um modelo treinado com
+      ~8 mil projetos avaliados pelo Banco Mundial.
+    </p>
+  </header>
+
+  <main class="layout">
+    <form id="formulario" class="cartao" novalidate>
+      <h2>Dados do projeto</h2>
+
+      <div class="grade">
+        <label>Região
+          <select name="regiao" data-atributo="wb_region" required></select>
+        </label>
+        <label>Área técnica
+          <select name="pratica_global" data-atributo="global_practice" required></select>
+        </label>
+        <label>Instrumento de financiamento
+          <select name="instrumento" data-atributo="lending_instrument_type" required></select>
+        </label>
+        <label>Tipo de acordo
+          <select name="tipo_acordo" data-atributo="agreement_type" required></select>
+        </label>
+        <label>Grupo de crédito do país
+          <select name="grupo_credito" data-atributo="country_lending_group" required></select>
+        </label>
+        <label>Situação do país
+          <select name="status_fcs" data-atributo="country_fcs_status" required></select>
+        </label>
+        <label>Ano de aprovação
+          <input type="number" name="ano_aprovacao" min="1980" max="2035" value="2025" required>
+        </label>
+        <label>Duração prevista (anos)
+          <input type="number" name="duracao_anos" min="0" max="25" value="6" required>
+        </label>
+      </div>
+
+      <button type="submit" id="botao-prever">Avaliar projeto</button>
+      <p id="erro" class="erro" role="alert" hidden></p>
+    </form>
+
+    <aside class="coluna-lateral">
+      <section id="resultado" class="cartao resultado vazio" aria-live="polite">
+        <p class="rotulo">Resultado</p>
+        <p id="resultado-texto" class="resultado-texto">Preencha o formulário e clique em “Avaliar projeto”.</p>
+        <p id="resultado-detalhe" class="resultado-detalhe"></p>
+      </section>
+
+      <section class="cartao modelo">
+        <p class="rotulo">Sobre o modelo</p>
+        <dl id="metricas"></dl>
+        <p class="nota">
+          O modelo indica <em>tendência de risco</em> e serve para priorizar supervisão,
+          não para decidir sozinho sobre um projeto.
+        </p>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="rodape">
+    Dados: IEG World Bank Project Performance Ratings (CC BY 4.0) · Guilherme Moraes
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

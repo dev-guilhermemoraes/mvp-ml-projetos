@@ -1,0 +1,94 @@
+{
+  "algoritmo": "SVM",
+  "versao_sklearn": "1.9.1",
+  "alvo": "insatisfatorio",
+  "classes": {
+    "0": "Satisfatório",
+    "1": "Insatisfatório"
+  },
+  "atributos_categoricos": [
+    "wb_region",
+    "global_practice",
+    "lending_instrument_type",
+    "agreement_type",
+    "country_lending_group",
+    "country_fcs_status"
+  ],
+  "atributos_numericos": [
+    "approval_fy",
+    "duracao_anos"
+  ],
+  "categorias": {
+    "wb_region": [
+      "Africa",
+      "East Asia and Pacific",
+      "Eastern and Southern Africa",
+      "Europe and Central Asia",
+      "Latin America and Caribbean",
+      "Middle East, North Africa, Afghanistan, and Pakistan",
+      "Other",
+      "South Asia",
+      "Western and Central Africa"
+    ],
+    "global_practice": [
+      "Digital & AI",
+      "Education",
+      "Energy",
+      "Environment, Natural Resources & the Blue Economy",
+      "Farming and Agribusiness",
+      "Finance, Competitiveness and Innovation",
+      "Governance",
+      "Health, Nutrition & Population",
+      "Macroeconomics, Trade and Investment",
+      "Poverty and Equity",
+      "Social Policy",
+      "Social Sustainability and Inclusion",
+      "Trade & Competitiveness",
+      "Transport and Logistics",
+      "Urban, Subnational Finance, Tourism, and Disaster Management",
+      "Water"
+    ],
+    "lending_instrument_type": [
+      "DPF",
+      "IPF"
+    ],
+    "agreement_type": [
+      "GEF",
+      "IBRD",
+      "IDA",
+      "MONT",
+      "RETF",
+      "SPF",
+      "Special Financing"
+    ],
+    "country_lending_group": [
+      "BLEND",
+      "IBRD",
+      "IDA",
+      "OTHER"
+    ],
+    "country_fcs_status": [
+      "FCS",
+      "non-FCS"
+    ]
+  },
+  "faixas_numericas": {
+    "approval_fy": {
+      "min": 1984,
+      "max": 2024,
+      "mediana": 2006.0
+    },
+    "duracao_anos": {
+      "min": 0,
+      "max": 19,
+      "mediana": 6.0
+    }
+  },
+  "metricas_teste": {
+    "F1 (insatisf.)": 0.4424,
+    "Recall (insatisf.)": 0.5965,
+    "Precision (insatisf.)": 0.3516,
+    "Acurácia balanceada": 0.6183,
+    "Acurácia": 0.6294
+  }
+}
