@@ -1,12 +1,14 @@
 # Preditor de Resultado de Projetos de Infraestrutura
 
-**🎥 Vídeo de apresentação:** https://www.youtube.com/watch?v=H3TuQsWvLFY
-
-**📓 Notebook no Colab:** https://colab.research.google.com/github/dev-guilhermemoraes/mvp-ml-projetos/blob/main/notebook/MVP_Preditor_Projetos_Banco_Mundial.ipynb
-
 MVP da pós-graduação em Engenharia de Software (Sprint: Qualidade de Software, Segurança e Sistemas Inteligentes).
 
 A aplicação prevê se um **projeto de investimento em infraestrutura** tende a ter resultado **satisfatório** ou **insatisfatório** a partir das características conhecidas na aprovação: região, área técnica, instrumento de financiamento, tipo de acordo, perfil do país, ano e duração. O modelo foi treinado com cerca de 8 mil projetos avaliados pelo *Independent Evaluation Group* (IEG) do Banco Mundial.
+
+## Links 
+
+**🎥 Vídeo de apresentação:** https://www.youtube.com/watch?v=H3TuQsWvLFY
+
+**📓 Notebook no Colab:** https://colab.research.google.com/github/dev-guilhermemoraes/mvp-ml-projetos/blob/main/notebook/MVP_Preditor_Projetos_Banco_Mundial.ipynb
 
 ## Estrutura do repositório
 
