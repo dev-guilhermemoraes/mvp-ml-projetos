@@ -3,7 +3,7 @@ flask-openapi3==4.3.2
 flask-cors
 pydantic>=2
 # Use a MESMA versão do scikit-learn do notebook (veja a 2ª célula do Colab).
-scikit-learn==1.9.1
+scikit-learn==1.6.1
 pandas
 joblib
 pytest
